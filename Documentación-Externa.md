@@ -1,8 +1,8 @@
 Welcome to the Datos1-Dots wiki!
 
-Historias de Usuario:
+Historia de Usuario:
 
-- Yo deseo tener un juego en el cual haya una pantalla donde yo una puntos con líneas y forme figuras geométricas.
+- Se desea tener un juego en el cuál haya una pantalla donde se unan puntos con líneas y forme figuras geométricas.
 
 - Yo deseo jugar con alguien más en línea.
 
